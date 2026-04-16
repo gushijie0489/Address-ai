@@ -1,0 +1,11 @@
+{
+  "name": "address-ai",
+  "version": "1.0.0",
+  "description": "Address AI backend utilities",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
