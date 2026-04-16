@@ -1,0 +1,20 @@
+{
+  "name": "address-ai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Address AI validation, parsing and geocoding service.",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "audit": "npm audit --production"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.4.1",
+    "helmet": "^8.0.0"
+  }
+}
